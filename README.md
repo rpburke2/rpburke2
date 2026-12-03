@@ -1,8 +1,9 @@
 # Hi, I'm Rob 👋
 
-I'm an independent builder interested in creating thoughtful digital experiences and solving practical problems through technology.
 
-I enjoy working across the intersection of product thinking, user experience, and front-end development — taking ideas from an initial concept through design, development, and refinement.
+I'm interested in how things work, how they could work better, and what it takes to build them. With a background in UX/UI design and a self-taught approach to development, I enjoy bringing creativity and problem-solving together.
+
+Big fan of figuring things out. Less of a fan of figuring out why it worked five minutes ago. Luckily, I'm usually more persistent than the problem. 😅
 
 ## Featured Projects
 
