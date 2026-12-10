@@ -1,6 +1,5 @@
 # Hi, I'm Rob 👋
 
-
 I'm interested in how things work, how they could work better, and what it takes to build them. With a background in UX/UI design and a self-taught approach to development, I enjoy bringing creativity and problem-solving together.
 
 Big fan of figuring things out. Less of a fan of figuring out why it worked five minutes ago. Luckily, I'm usually more persistent than the problem. 😅
@@ -18,7 +17,20 @@ An interactive practice management application concept designed for independent 
 - Responsive desktop and tablet layouts
 - Deployed with Vercel
 
-**[View Live Demo ↗](https://vega-practice-management.vercel.app/)** · **[View Source Code](https://github.com/rpburke2/vega-practice-management)**
+[**View Live Demo ↗**](https://vega-practice-management.vercel.app/) · [**View Source Code**](https://github.com/rpburke2/vega-practice-management)
+
+### MuvFwd — Technology Job Discovery Platform
+
+A self-initiated platform designed to make finding relevant technology opportunities easier. MuvFwd brings job listings from multiple sources into one searchable experience, with no account required to browse.
+
+- Built a unified job discovery experience with search, filtering, and sorting
+- Integrated multiple job sources and ATS platforms
+- Developed a TypeScript ingestion pipeline with data validation, duplicate handling, and listing lifecycle management
+- Designed a low-friction experience where accounts are only needed for saving jobs
+- React, TypeScript, Vite, Supabase, and Python collection tooling
+- Deployed with Vercel
+
+[**Visit MuvFwd ↗**](https://muvfwd.vercel.app/) · [**View Source Code**](https://github.com/rpburke2/muvfwd)
 
 ### KINETIK — Creative Technology Studio
 
@@ -29,7 +41,7 @@ A self-initiated website concept designed and developed from the ground up using
 - Accessibility and cross-device testing
 - Published with GitHub Pages
 
-**[View Live Website ↗](https://rpburke2.github.io/kinetik-creative-studio/)** · **[View Source Code](https://github.com/rpburke2/kinetik-creative-studio)**
+[**View Live Website ↗**](https://rpburke2.github.io/kinetik-creative-studio/) · [**View Source Code**](https://github.com/rpburke2/kinetik-creative-studio)
 
 ## Technologies
 
@@ -39,6 +51,8 @@ A self-initiated website concept designed and developed from the ground up using
 - React
 - TypeScript
 - Vite
+- Supabase
+- Python
 - Git & GitHub
 
 ## What I'm Exploring
