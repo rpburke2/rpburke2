@@ -45,15 +45,30 @@ A self-initiated website concept designed and developed from the ground up using
 
 ## Technologies
 
+**Languages & Markup**
 - HTML5
 - CSS3
 - JavaScript
-- React
 - TypeScript
-- Vite
-- Supabase
 - Python
+- SQL
+
+**Frameworks & Libraries**
+- React
+- Vite
+
+**Databases & Data**
+- Supabase
+- PostgreSQL
+- JSON
+- REST APIs
+
+**Tools & Platforms**
+- Node.js
+- npm
 - Git & GitHub
+- GitHub Actions
+- Vercel
 
 ## What I'm Exploring
 
